@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login Page</title>
+  <link rel="stylesheet" href="login.css">
+  <!-- FontAwesome untuk ikon sosial media -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <div class="login-card">
+    <!-- Sisi Kiri (Hero) -->
+    <!-- Sisi Kiri (Hero) -->
+    <div class="left-section">
+      <!-- Gambar Logo 1x1 -->
+      <div class="logo-container">
+        <img src="SAKA.png" alt="Logo" class="user-logo">
+      </div>
+      
+      <h1 class="title">Welcome!</h1>
+      <div class="divider"></div>
+      
+      <p class="description">
+        Selamat datang di SMAN SAKA 479, tempat di mana kami berkomitmen memupuk generasi muda yang berdaya saing tingggi dan bersiap menghadapi tantangan masa depan.
+      </p>
+      
+      <button class="btn-learn">Learn More</button>
+    </div>
+
+    <!-- Sisi Kanan (Form Login) -->
+    <div class="right-section">
+      <div class="form-box">
+        <h2>Sign <span class="underline">in</span></h2>
+        
+        <form id="loginForm">
+          <div class="input-group">
+            <label for="username">User Name</label>
+            <input type="text" id="username" placeholder="username" required autocomplete="off">
+          </div>
+
+          <div class="input-group">
+            <label for="password">Password</label>
+            <input type="password" id="password" placeholder="••••••••" required>
+          </div>
+
+          <!-- Pesan Error -->
+          <div id="errorMessage" class="error-message"></div>
+
+          <button type="submit" class="btn-submit">Submit</button>
+        </form>
+
+        <div class="social-icons">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-pinterest-p"></i></a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="login.js"></script>
+</body>
+</html>

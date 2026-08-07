@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Administrasi & Pembayaran - SMAN SAKA 479</title>
+  <link rel="stylesheet" href="pembayaran.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Top Navbar -->
+  <header class="navbar">
+    <div class="brand-info">
+      <img src="SAKA.png" alt="Logo SMAN SAKA 479" class="nav-logo">
+      <div>
+        <h1 class="brand-name">SMAN SAKA 479</h1>
+        <p class="brand-sub">Portal Administrasi Keuangan</p>
+      </div>
+    </div>
+    <a href="menu.html" class="btn-back"><i class="fas fa-arrow-left"></i> Kembali</a>
+  </header>
+
+  <main class="main-container">
+
+    <!-- Card Ringkasan Statistik -->
+    <section class="stats-grid">
+      <div class="stat-card">
+        <div class="stat-icon gold"><i class="fas fa-wallet"></i></div>
+        <div>
+          <span class="stat-label">Total Pemasukan</span>
+          <h3 id="statTotalNominal">Rp 0</h3>
+        </div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-icon blue"><i class="fas fa-receipt"></i></div>
+        <div>
+          <span class="stat-label">Total Transaksi</span>
+          <h3 id="statTotalCount">0 Transaksi</h3>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tab Control -->
+    <div class="tab-container">
+      <button class="tab-btn active" onclick="openTab(event, 'tabForm')">
+        <i class="fas fa-plus-circle"></i> Input Pembayaran Baru
+      </button>
+      <button class="tab-btn" onclick="openTab(event, 'tabRiwayat')">
+        <i class="fas fa-history"></i> Riwayat & Laporan Transaksi
+      </button>
+    </div>
+
+    <!-- Content Tab 1: Form Input -->
+    <section id="tabForm" class="tab-content active">
+      <div class="card-panel">
+        <div class="panel-header">
+          <h2>Formulir Pembayaran Siswa</h2>
+          <p>Lengkapi data di bawah ini untuk mencatat transaksi pembayaran baru.</p>
+        </div>
+
+        <form id="pembayaranForm" class="form-grid">
+          <div class="form-group">
+            <label for="namaSiswa">Nama Lengkap Siswa</label>
+            <input type="text" id="namaSiswa" placeholder="Contoh: Ahmad Fauzi" required>
+          </div>
+
+          <div class="form-group">
+            <label for="nikSiswa">NIK / NISN</label>
+            <input type="number" id="nikSiswa" placeholder="16 digit NIK atau NISN" required>
+          </div>
+
+          <div class="form-group">
+            <label for="jenisPembayaran">Kategori Pembayaran</label>
+            <select id="jenisPembayaran" required>
+              <option value="" disabled selected>-- Pilih Jenis Pembayaran --</option>
+              <option value="SPP Bulanan">SPP Bulanan</option>
+              <option value="Uang Gedung / Pembangunan">Uang Gedung / Pembangunan</option>
+              <option value="Seragam & Atribut">Seragam & Atribut</option>
+              <option value="Buku & LKS">Buku & LKS</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="nominal">Nominal Pembayaran (Rp)</label>
+            <input type="number" id="nominal" placeholder="Masukkan jumlah uang" required>
+          </div>
+
+          <div class="form-group full-width">
+            <label for="metodeBayar">Metode / Kanal Pembayaran</label>
+            <select id="metodeBayar" required>
+              <option value="Tunai / Kasir Sekolah">Tunai / Loket Sekolah</option>
+              <option value="Transfer Bank BCA">Transfer Bank BCA</option>
+              <option value="Transfer Bank Mandiri">Transfer Bank Mandiri</option>
+              <option value="QRIS / E-Wallet">QRIS / E-Wallet</option>
+            </select>
+          </div>
+
+          <div class="form-actions full-width">
+            <button type="reset" class="btn-reset">Reset Form</button>
+            <button type="submit" class="btn-submit">Proses & Simpan Transaksi</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- Content Tab 2: Tabel Riwayat -->
+    <section id="tabRiwayat" class="tab-content">
+      <div class="card-panel">
+        <div class="panel-header header-flex">
+          <div>
+            <h2>Riwayat Transaksi Masuk</h2>
+            <p>Daftar seluruh transaksi pembayaran yang berhasil dicatat.</p>
+          </div>
+          <button id="btnClearBayar" class="btn-danger"><i class="fas fa-trash-alt"></i> Hapus Semua</button>
+        </div>
+
+        <div class="table-responsive">
+          <table>
+            <thead>
+              <tr>
+                <th>No</th>
+                <th>Tanggal</th>
+                <th>Siswa</th>
+                <th>Kategori</th>
+                <th>Nominal</th>
+                <th>Metode</th>
+                <th>Aksi</th>
+              </tr>
+            </thead>
+            <tbody id="tabelBayarBody">
+              <!-- Data dimasukkan secara otomatis oleh JS -->
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="pembayaran.js"></script>
+</body>
+</html>

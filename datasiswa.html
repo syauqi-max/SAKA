@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Data Siswa - SMAN SAKA 479</title>
+  <link rel="stylesheet" href="pendaftaran&data.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="brand-info">
+      <img src="SAKA.png" alt="Logo SMAN SAKA 479" class="nav-logo">
+      <span class="brand-name">SMAN SAKA 479</span>
+    </div>
+    <div class="nav-actions">
+      <a href="pendaftaran.html" class="btn-add"><i class="fas fa-plus"></i> Tambah Siswa</a>
+      <a href="menu.html" class="btn-back"><i class="fas fa-arrow-left"></i> Kembali</a>
+    </div>
+  </header>
+
+  <main class="main-container wide">
+    <div class="table-card">
+      <div class="table-header">
+        <h2>Data Siswa Terdaftar</h2>
+        <button id="btnClear" class="btn-clear"><i class="fas fa-trash"></i> Hapus Semua Data</button>
+      </div>
+
+      <div class="table-responsive">
+        <table>
+          <thead>
+            <tr>
+              <th>No</th>
+              <th>Nama Lengkap</th>
+              <th>Panggilan</th>
+              <th>L/P</th>
+              <th>NIK</th>
+              <th>Nama Wali</th>
+              <th>No. Telp</th>
+              <th>Program Keahlian</th>
+              <th>Aksi</th>
+            </tr>
+          </thead>
+          <tbody id="tabelSiswaBody">
+            <!-- Data dari pendaftaran akan muncul di sini secara otomatis -->
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </main>
+
+  <script src="datasiswa.js"></script>
+</body>
+</html>

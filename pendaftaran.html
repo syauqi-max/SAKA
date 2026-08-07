@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pendaftaran Siswa Baru - SMAN SAKA 479</title>
+  <link rel="stylesheet" href="pendaftaran&data.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="brand-info">
+      <img src="SAKA.png" alt="Logo SMAN SAKA 479" class="nav-logo">
+      <span class="brand-name">SMAN SAKA 479</span>
+    </div>
+    <a href="menu.html" class="btn-back"><i class="fas fa-arrow-left"></i> Kembali ke Menu</a>
+  </header>
+
+  <main class="main-container">
+    <div class="form-card">
+      <h2>Form Pendaftaran Siswa Baru</h2>
+      <p class="subtitle">Lengkapi formulir di bawah ini dengan data yang valid.</p>
+
+      <form id="pendaftaranForm">
+        <div class="form-grid">
+          
+          <div class="input-group">
+            <label for="namaLengkap">Nama Lengkap</label>
+            <input type="text" id="namaLengkap" placeholder="Masukkan nama lengkap" required>
+          </div>
+
+          <div class="input-group">
+            <label for="namaPanggilan">Nama Panggilan</label>
+            <input type="text" id="namaPanggilan" placeholder="Masukkan nama panggilan" required>
+          </div>
+
+          <div class="input-group">
+            <label for="jenisKelamin">Jenis Kelamin</label>
+            <select id="jenisKelamin" required>
+              <option value="" disabled selected>-- Pilih Jenis Kelamin --</option>
+              <option value="Laki-laki">Laki-laki</option>
+              <option value="Perempuan">Perempuan</option>
+            </select>
+          </div>
+
+          <div class="input-group">
+            <label for="nik">NIK (Nomor Induk Kependudukan)</label>
+            <input type="number" id="nik" placeholder="16 digit NIK" required>
+          </div>
+
+          <div class="input-group">
+            <label for="namaWali">Nama Wali</label>
+            <input type="text" id="namaWali" placeholder="Masukkan nama orang tua / wali" required>
+          </div>
+
+          <div class="input-group">
+            <label for="noTelepon">No. Telepon / WhatsApp</label>
+            <input type="tel" id="noTelepon" placeholder="Contoh: 08123456789" required>
+          </div>
+
+          <div class="input-group full-width">
+            <label for="programKeahlian">Program Keahlian</label>
+            <select id="programKeahlian" required>
+              <option value="" disabled selected>-- Pilih Program Keahlian --</option>
+              <option value="PM (Pemasaran)">PM (Pemasaran)</option>
+              <option value="AKL (Akuntansi & Keuangan Lembaga)">AKL (Akuntansi & Keuangan Lembaga)</option>
+              <option value="TO (Teknik Otomotif)">TO (Teknik Otomotif)</option>
+              <option value="PPLG (Pengembangan Perangkat Lunak & Gim)">PPLG (Pengembangan Perangkat Lunak & Gim)</option>
+            </select>
+          </div>
+
+        </div>
+
+        <div class="form-actions">
+          <button type="submit" class="btn-submit">Daftar Sekarang</button>
+        </div>
+      </form>
+    </div>
+  </main>
+
+  <script src="pendaftaran.js"></script>
+</body>
+</html>

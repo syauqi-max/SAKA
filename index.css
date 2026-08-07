@@ -1,0 +1,134 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background-color: #f4f8ff; /* Warna background soft blue sesuai referensi */
+  color: #1a1a1a;
+  min-height: 100vh;
+}
+
+/* Layout Container */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* Navbar Style */
+.navbar {
+  padding: 20px 0;
+  background-color: transparent;
+}
+
+.nav-container {
+  display: flex;
+  align-items: center;
+}
+
+.logo-img {
+  height: 200px;
+  object-fit: contain;
+}
+
+/* Hero Section Style */
+.hero {
+  padding: 40px 0 80px;
+}
+
+.hero-container {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  align-items: center;
+  gap: 40px;
+}
+
+/* Sisi Kiri */
+.tagline {
+  color: #1260ee;
+  font-weight: 700;
+  font-size: 0.9rem;
+  letter-spacing: 1.5px;
+  display: inline-block;
+  margin-bottom: 16px;
+}
+
+.main-title {
+  color: #0d233a;
+  font-size: 2.8rem;
+  font-weight: 800;
+  line-height: 1.25;
+  margin-bottom: 20px;
+}
+
+.description {
+  color: #556070;
+  font-size: 1rem;
+  line-height: 1.6;
+  margin-bottom: 35px;
+  max-width: 540px;
+}
+
+.description strong {
+  color: #1a1a1a;
+}
+
+/* Tombol Daftar Sekarang */
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background-color: #0044ff; /* Biru terang sesuai referensi */
+  color: #ffffff;
+  padding: 14px 28px;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 0.95rem;
+  text-decoration: none;
+  box-shadow: 0 8px 20px rgba(0, 68, 255, 0.3);
+  transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+  background-color: #0033cc;
+  transform: translateY(-2px);
+  box-shadow: 0 12px 25px rgba(0, 68, 255, 0.4);
+}
+
+/* Sisi Kanan Gambar */
+.hero-image {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero-image img {
+  width: 100%;
+  max-width: 600px;
+  height: auto;
+  object-fit: contain;
+}
+
+/* Responsive Tampilan Mobile / Tablet */
+@media (max-width: 992px) {
+  .hero-container {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .main-title {
+    font-size: 2.1rem;
+  }
+
+  .description {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .hero-image {
+    margin-top: 20px;
+  }
+}

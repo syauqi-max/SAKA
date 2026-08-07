@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard Utama - SMAN SAKA 479</title>
+  <link rel="stylesheet" href="menu.css">
+  <!-- FontAwesome untuk Ikon -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Header / Navbar -->
+  <header class="navbar">
+    <div class="brand-info">
+      <img src="SAKA.png" alt="Logo SMAN SAKA 479" class="nav-logo">
+      <span class="brand-name">SMAN SAKA 479</span>
+    </div>
+    <div class="user-info">
+      <span class="welcome-text">Selamat Datang, <strong>Admin</strong></span>
+      <a href="login.html" class="btn-logout"><i class="fas fa-sign-out-alt"></i> Keluar</a>
+    </div>
+  </header>
+
+  <!-- Main Content Container -->
+  <main class="main-container">
+    <div class="welcome-banner">
+      <h2>Sistem Informasi Akademik</h2>
+      <p>Pilih salah satu menu di bawah ini untuk mengelola data sekolah.</p>
+    </div>
+
+    <!-- Grid Menu Utama -->
+    <div class="menu-grid">
+      
+      <!-- Card 1: Pendaftaran (Arahkan ke pendaftaran.html) -->
+      <a href="pendaftaran.html" class="menu-card">
+        <div class="card-icon">
+          <i class="fas fa-user-plus"></i>
+        </div>
+        <h3>Pendaftaran</h3>
+        <p>Kelola pendaftaran siswa baru dan verifikasi berkas masuk.</p>
+      </a>
+
+      <!-- Card 2: Data Siswa (Arahkan ke data-siswa.html) -->
+      <a href="datasiswa.html" class="menu-card">
+        <div class="card-icon">
+          <i class="fas fa-user-graduate"></i>
+        </div>
+        <h3>Data Siswa</h3>
+        <p>Lihat, tambah, dan edit informasi profil seluruh siswa aktif.</p>
+      </a>
+
+      <!-- Card 3: Program Keahlian (Arahkan ke program-keahlian.html) -->
+      <a href="programkeahlian.html" class="menu-card">
+        <div class="card-icon">
+          <i class="fas fa-award"></i>
+        </div>
+        <h3>Program Keahlian</h3>
+        <p>Informasi jurusan, kurikulum, serta alokasi kelas siswa.</p>
+      </a>
+
+      <!-- Card 4: Pembayaran (Arahkan ke pembayaran.html) -->
+      <a href="pembayaran.html" class="menu-card">
+        <div class="card-icon">
+          <i class="fas fa-wallet"></i>
+        </div>
+        <h3>Pembayaran</h3>
+        <p>Transaksi SPP, administrasi, dan riwayat tagihan siswa.</p>
+      </a>
+
+    </div>
+  </main>
+
+</body>
+</html>
